@@ -38,4 +38,4 @@ Advanced information to better understand & modify the workflow:
 
 4. [[Snakefile (rules and relationships) | Snakefile (rules and relationships)]]
 5. [[Scripts | Scripts]]
-6. [[Software & tools | Software & tools]]
+6. [[Software and tools | Software and tools]]
