@@ -30,7 +30,7 @@ snakemake
 Basic steps to run & get an idea of the workflow:
 
 1. Overview
-2. Input files
+2. [[Input files|Input files]]
 3. Configuration file
 4. Output structure
 
