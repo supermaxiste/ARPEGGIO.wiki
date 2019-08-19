@@ -8,12 +8,9 @@ To use ARPEGGIO you need to [install Snakemake via Conda](https://snakemake.read
 (**Note: the first time might take a while**)
 
 ```
-git clone https://github.com/supermaxiste/ARPEGGIO            # clone repository
+git clone https://github.com/supermaxiste/ARPEGGIO
 cd ARPEGGIO
-conda install conda-build                                     # install conda-build tool
-conda build eagle                                             # build EAGLE-RC locally
-conda env create --name ARPEGGIO -f envs/environment.yaml     # create environment called ARPEGGIO
-conda install -n ARPEGGIO --use-local eagle                   # add EAGLE-RC to ARPEGGIO environment
+snakemake --use-conda
 ```
 
 ## Quick start
