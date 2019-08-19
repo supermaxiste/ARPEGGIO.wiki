@@ -2,24 +2,15 @@
 
 Welcome to the ARPEGGIO wiki! Here you can find a step-by-step guide on how to set up ARPEGGIO. Please use the sidebar to find details about different steps required to run ARPEGGIO.
 
-## Quick install
+## Quick install & start
 
-To use ARPEGGIO you need to [install Snakemake via Conda](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html). Once everything is set up, run the following commands to clone the ARPEGGIO repository to your computer and create a conda environment with all the tools needed to run the analyses in the workflow. 
-(**Note: the first time might take a while**)
+To use ARPEGGIO you need to [install Snakemake via Conda](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html) and [install EAGLE via Github](https://github.com/tony-kuo/eagle). Once everything is set up, you just need to specify to path to `eagle-rc` in `config.yaml`. Once that's done, run the following commands to clone the ARPEGGIO repository to your computer and run the workflow.
+(**Note: the first time might take a while to create the environments**)
 
 ```
 git clone https://github.com/supermaxiste/ARPEGGIO
 cd ARPEGGIO
 snakemake --use-conda
-```
-
-## Quick start
-
-Once everything is installed, to run the ARPEGGIO workflow use the following commands (in the ARPEGGIO folder):
-
-```
-conda activate ARPEGGIO
-snakemake
 ```
 
 ## Setup, run and understand ARPEGGIO
