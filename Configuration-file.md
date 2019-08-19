@@ -18,7 +18,7 @@ The configuration file includes all the details about how the data will be analy
 
 ### CONDITIONAL RULES
 
-This set of parameters allows you to run just a part of the workflow instead of everything (from the top). Some steps of the workflow are mandatory while others are optional. The mandatory steps, if set to `False`, do not allow for further mandatory steps to be set to `True`, unless the output of the mandatory step exists and has the correct folder structure and filename format. This means that you can skip a mandatory step only if you plan on stopping your analysis there.
+This set of parameters allows you to run just a part of the workflow instead of everything (from the top). Some steps of the workflow are mandatory while others are optional. The mandatory steps, if set to `False`, do not allow for downstream mandatory steps to be set to `True`, unless the output of the mandatory step exists and has the correct folder structure and filename format. This means that you can skip a mandatory step only if you plan on stopping your analysis there.
 
 * `IS_PAIRED`: Is the data paired-end?
 * `RUN_TRIMMING`: OPTIONAL, do you want to trim your reads?
