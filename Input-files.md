@@ -1,4 +1,4 @@
-Two input files are needed to run ARPEGGIO:
+Three input files are needed to run ARPEGGIO:
 
 ### 1) Compressed Fastq files
 
@@ -15,6 +15,10 @@ This file has 3 columns: `name`, `type` and `origin`.
 * The `name` column includes the sample names prefixes found in the compressed fastq files. For example: with the PE file `parent1_R1.fastq.gz`, the name column will include `parent1`.
 * The `type` column specifies whether the reads are PE or SE.
 * The `origin` column has three different levels: `parent1`, `parent2` and `allopolyploid`. The first two specify whether the sample comes from one or the other parental species, while the third specifies that the sample is from the allopolyploid species.
+
+### 3) Genome assemblies
+
+Genome assemblies from the two parental species are required.
 
 ### Important notes
 
