@@ -13,7 +13,7 @@ cd ARPEGGIO
 snakemake --use-conda
 ```
 
-## Setup, run and understand ARPEGGIO
+## Wiki index
 
 Basic steps to run & get an idea of the workflow:
 
