@@ -68,3 +68,22 @@ TRIM: do you want to trim your reads? If set to False, the following parameters 
 For the next parameter, the information required can be found in the 9th column of the annotation file (attributes). In this column there should be a geneID string such as ID=AT123456 (the string in this case is "ID"). Please specify the geneID string for each parent! Common strings include: ID, geneID, gene.
 GENE_ID_PARENT_1: geneID string for first parent species
 GENE_ID_PARENT_2: geneID string for first parent species
+
+## Next section
+
+4. [[Output structure | Output structure]]
+
+## Wiki Index
+
+Basic steps to run & get an idea of the workflow:
+
+1. [[Overview | Overview]]
+2. [[Input files | Input files]]
+3. **Configuration file**
+4. [[Output structure | Output structure]]
+
+Advanced information to better understand & modify the workflow:
+
+4. [[Snakefile (rules and relationships) | Snakefile (rules and relationships)]]
+5. [[Scripts | Scripts]]
+6. [[Software and tools | Software and tools]]
