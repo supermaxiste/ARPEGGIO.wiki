@@ -38,7 +38,7 @@ ARPEGGIO includes 6 main steps to analyze WGBS data and it's up to the user to s
 
 2. [[Input files | Input files]]
 
-## Setup, run and understand ARPEGGIO
+## Wiki index
 
 Basic steps to run & get an idea of the workflow:
 
