@@ -2,15 +2,16 @@
 
 ARPEGGIO is a Snakemake workflow to analyze Whole Genome Bisulfite Sequencing (WGBS) data coming from allopolyploid species. In order to use this workflow you will need the following:
 
-1. WGBS data (Paired-end or Single-end) from:
-    a) An allopolyploid species and its two parental species OR
-    b) An allopolyploid species in two different conditions/treatments
-    c) A diploid species in two different conditions/treatments
+1. WGBS data (Paired-end or Single-end) from:  
+    a. An allopolyploid species and its two parental species OR  
+    b. An allopolyploid species in two different conditions/treatments OR  
+    c. A diploid species in two different conditions/treatments  
+
 *Note: you will always need at least two samples per condition/species in order to obtain differentially methylated regions (DMRs).*
 
-2. The assembled genomes from:
-    a+b) The two parental species
-    c) The diploid species
+2. The assembled genomes from:  
+    a. and b. The two parental species  
+    c. The diploid species
 
 And that's it! 
 
