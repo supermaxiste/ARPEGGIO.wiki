@@ -33,3 +33,22 @@ ARPEGGIO includes 6 main steps to analyze WGBS data and it's up to the user to s
 4. Read sorting
 5. DMR analysis
 6. Downstream analyses
+
+## Next section
+
+2. [[Input files | Input files]]
+
+## Setup, run and understand ARPEGGIO
+
+Basic steps to run & get an idea of the workflow:
+
+1. **Overview**
+2. [[Input files | Input files]]
+3. [[Configuration file | Configuration file]]
+4. [[Output structure | Output structure]]
+
+Advanced information to better understand & modify the workflow:
+
+4. [[Snakefile (rules and relationships) | Snakefile (rules and relationships)]]
+5. [[Scripts | Scripts]]
+6. [[Software and tools | Software and tools]]
