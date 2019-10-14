@@ -14,7 +14,6 @@ The configuration file includes all the details about how the data will be analy
 * `CORES_NUMBER`: number of cores to be used for the analyses
 * `OUTPUT`: path to output folder
 * `METADATA`: path to metadata file
-* `EAGLE`: path to eagle-rc
 
 ### CONDITIONAL RULES
 
