@@ -4,7 +4,7 @@ Welcome to the ARPEGGIO wiki! Here you can find a step-by-step guide on how to s
 
 ## Quick install & start
 
-To use ARPEGGIO you need to [install Snakemake via Conda](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html). Once everything is set up, run the following commands to clone the ARPEGGIO repository to your computer and run the workflow.
+To use ARPEGGIO you need to [install Snakemake via Conda](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html). Once everything is set up, run the following commands to clone the ARPEGGIO repository to your computer and run the workflow with a test dataset.
 (**Note: the first time might take a while to create the environments**)
 
 ```
