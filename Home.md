@@ -4,7 +4,7 @@ Welcome to the ARPEGGIO wiki! Here you can find a step-by-step guide on how to s
 
 ## Quick install & start
 
-To use ARPEGGIO you need to [install Snakemake via Conda](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html) and [install EAGLE via Github](https://github.com/tony-kuo/eagle). Once everything is set up, you just need to specify to path to `eagle-rc` in `config.yaml`. Once that's done, run the following commands to clone the ARPEGGIO repository to your computer and run the workflow.
+To use ARPEGGIO you need to [install Snakemake via Conda](https://snakemake.readthedocs.io/en/stable/getting_started/installation.html). Once everything is set up, run the following commands to clone the ARPEGGIO repository to your computer and run the workflow.
 (**Note: the first time might take a while to create the environments**)
 
 ```
@@ -24,6 +24,6 @@ Basic steps to run & get an idea of the workflow:
 
 Advanced information to better understand & modify the workflow:
 
-4. [[Snakefile (rules and relationships) | Snakefile (rules and relationships)]]
-5. [[Scripts | Scripts]]
-6. [[Software and tools | Software and tools]]
+5. [[Snakefile (rules and relationships) | Snakefile (rules and relationships)]]
+6. [[Scripts | Scripts]]
+7. [[Software and tools | Software and tools]]
