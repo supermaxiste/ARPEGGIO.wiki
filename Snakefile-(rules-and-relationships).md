@@ -1,1 +1,1 @@
-Snakefile (rules and relationships)
+This section goes through the nine different Snakemake files (`.smk`) and specifies how the rules are related to each other.
