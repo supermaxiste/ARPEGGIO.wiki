@@ -80,3 +80,16 @@ All parameters were set to default.
 | samtools  | [🌏](http://www.htslib.org/)  | [📰](https://doi.org/10.1093/bioinformatics/btp352)  | Li _et al._  |
 | Trim Galore  | [🌏](https://www.bioinformatics.babraham.ac.uk/projects/trim_galore/)  | [📰](https://www.bioinformatics.babraham.ac.uk/projects/trim_galore/)  | Felix Krueger  |
 | qualimap  | [🌏](http://qualimap.bioinfo.cipf.es/)  | [📰](https://doi.org/10.1093/bioinformatics/bts503)  | García-Alcalde _et al._  |
+
+
+1. [[Overview | Overview]]
+2. [[Input files | Input files]]
+3. [[Configuration file | Configuration file]]
+4. [[Output structure | Output structure]]
+5. [[Running Snakemake | Running Snakemake]]
+
+Advanced information to better understand & modify the workflow:
+
+6. [[Snakefile (rules and relationships) | Snakefile (rules and relationships)]]
+7. [[Scripts | Scripts]]
+8. **Software and tools**
