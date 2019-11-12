@@ -101,3 +101,19 @@ Script in a nutshell:
 * Pick the columns of interest from different files
 * Add methylation status (increase or decrease) and gene ID
 * Arrange everything nicely
+
+## Wiki index
+
+Basic steps to run & get an idea of the workflow:
+
+1. [[Overview | Overview]]
+2. [[Input files | Input files]]
+3. [[Configuration file | Configuration file]]
+4. [[Output structure | Output structure]]
+5. [[Running Snakemake | Running Snakemake]]
+
+Advanced information to better understand & modify the workflow:
+
+6. [[Snakefile (rules and relationships) | Snakefile (rules and relationships)]]
+7. **Scripts**
+8. [[Software and tools | Software and tools]]
