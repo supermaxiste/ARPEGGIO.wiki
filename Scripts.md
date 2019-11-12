@@ -102,6 +102,10 @@ Script in a nutshell:
 * Add methylation status (increase or decrease) and gene ID
 * Arrange everything nicely
 
+## Next section
+
+8. [[Software and tools | Software and tools]]
+
 ## Wiki index
 
 Basic steps to run & get an idea of the workflow:
