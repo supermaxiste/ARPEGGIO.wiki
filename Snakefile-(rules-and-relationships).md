@@ -21,6 +21,10 @@ Paired-end data:
 
 <a href="https://github.com/supermaxiste/ARPEGGIO/tree/master/images/rules_and_relationships_pe_envs.png" rel="rules and relationships paired-end data with environments">![rules and relationships single-end data](https://github.com/supermaxiste/ARPEGGIO/tree/master/images/rules_and_relationships_pe_envs.png)</a>
 
+## Next section
+
+7. [[Scripts | Scripts]]
+
 ## Wiki index
 
 Basic steps to run & get an idea of the workflow:
