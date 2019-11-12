@@ -16,6 +16,10 @@ snakemake -n
 
 If you're getting a list of rules starting with `Job counts` settings are fine.
 
+## Next section 
+
+6. [[Snakefile (rules and relationships) | Snakefile (rules and relationships)]]
+
 ## Wiki index
 
 Basic steps to run & get an idea of the workflow:
