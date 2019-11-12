@@ -81,6 +81,7 @@ All parameters were set to default.
 | Trim Galore  | [🌏](https://www.bioinformatics.babraham.ac.uk/projects/trim_galore/)  | [📰](https://www.bioinformatics.babraham.ac.uk/projects/trim_galore/)  | Felix Krueger  |
 | qualimap  | [🌏](http://qualimap.bioinfo.cipf.es/)  | [📰](https://doi.org/10.1093/bioinformatics/bts503)  | García-Alcalde _et al._  |
 
+## Wiki index
 
 1. [[Overview | Overview]]
 2. [[Input files | Input files]]
