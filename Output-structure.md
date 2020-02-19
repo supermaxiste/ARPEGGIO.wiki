@@ -239,7 +239,7 @@ For more information about these files, please visit the [EAGLE-RC repository](h
 
 ## Next section
 
-5. [[Snakefile (rules and relationships) | Snakefile (rules and relationships)]]
+6. [[Snakefile (rules and relationships) | Snakefile (rules and relationships)]]
 
 ## Wiki index
 
