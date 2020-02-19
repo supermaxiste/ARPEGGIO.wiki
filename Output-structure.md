@@ -15,7 +15,6 @@ output
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [CHH_context](#chh_context)  
 |-- [FastQC](#fastqc)   
 |-- [FASTQtrimmed](#fastqtrimmed)  
-|-- logs  
 |-- [MultiQC](#multiqc)  
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- multiqc_data  
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- multiqc_report.html  
