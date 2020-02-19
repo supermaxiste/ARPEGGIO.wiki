@@ -1,6 +1,6 @@
 ## Welcome
 
-Welcome to the ARPEGGIO wiki! Here you can find a step-by-step guide on how to set up ARPEGGIO. Please use the sidebar to find details about different steps required to run ARPEGGIO.
+Welcome to the ARPEGGIO wiki! Here you can find a step-by-step guide on how to set up ARPEGGIO. Please use the Wiki index below to find details about the different steps required to run ARPEGGIO.
 
 ## Quick install & start
 
@@ -20,8 +20,8 @@ Basic steps to run & get an idea of the workflow:
 1. [[Overview | Overview]]
 2. [[Input files | Input files]]
 3. [[Configuration file | Configuration file]]
-4. [[Output structure | Output structure]]
-5. [[Running Snakemake | Running Snakemake]]
+4. [[Running Snakemake | Running Snakemake]]
+5. [[Output structure | Output structure]]
 
 Advanced information to better understand & modify the workflow:
 
