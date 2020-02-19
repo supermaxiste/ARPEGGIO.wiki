@@ -80,7 +80,7 @@ GENE_ID_PARENT_2: geneID string for second parent species
 
 ## Next section
 
-4. [[Output structure | Output structure]]
+4. [[Running Snakemake | Running Snakemake]]
 
 ## Wiki index
 
@@ -89,8 +89,8 @@ Basic steps to run & get an idea of the workflow:
 1. [[Overview | Overview]]
 2. [[Input files | Input files]]
 3. **Configuration file**
-4. [[Output structure | Output structure]]
-5. [[Running Snakemake | Running Snakemake]]
+4. [[Running Snakemake | Running Snakemake]]
+5. [[Output structure | Output structure]]
 
 Advanced information to better understand & modify the workflow:
 
