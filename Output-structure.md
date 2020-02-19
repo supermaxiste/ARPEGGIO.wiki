@@ -239,7 +239,7 @@ For more information about these files, please visit the [EAGLE-RC repository](h
 
 ## Next section
 
-5. [[Running Snakemake | Running Snakemake]]
+5. [[Snakefile (rules and relationships) | Snakefile (rules and relationships)]]
 
 ## Wiki index
 
@@ -248,8 +248,8 @@ Basic steps to run & get an idea of the workflow:
 1. [[Overview | Overview]]
 2. [[Input files | Input files]]
 3. [[Configuration file | Configuration file]]
-4. **Output structure**
-5. [[Running Snakemake | Running Snakemake]]
+4. [[Running Snakemake | Running Snakemake]]
+5. **Output structure**
 
 Advanced information to better understand & modify the workflow:
 
