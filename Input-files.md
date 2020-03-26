@@ -25,7 +25,7 @@ This file has 4 columns: `name`, `type`, `origin` and `condition`.
 
 ### 3) Genome assemblies
 
-Genome assemblies from the two parental species are required.
+Genome assemblies from the two parental species are required and it's recommended to have **different chromosome/scaffold names** between the two.
 
 ### Important notes
 
