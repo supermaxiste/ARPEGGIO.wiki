@@ -59,6 +59,8 @@ TRIM: do you want to trim your reads? If set to False, the following parameters 
 * `GENOME_PARENT_1`: path to folder of the assembly of first parent species
 * `GENOME_PARENT_2`: path to folder of the assembly of second parent species
 
+* `UNFINISHED_GENOME`: set to `TRUE` if the assembly used has thousands of scaffolds. If set to `FALSE` with an assembly with many scaffolds, it might cause errors.
+
 ### READ SORTING
 
 * `PHRED_SCORE_64`: set to TRUE if the PHRED score is in the 64 scale
