@@ -63,7 +63,7 @@ File with all duplicate reads removed.
 
 * `1.<SAMPLE_NAME>_R1_val_1_bismark_bt2_pe.deduplicated_sorted.bam` or `2.<SAMPLE_NAME>_R1_val_1_bismark_bt2_pe.deduplicated_sorted.bam`
  
-File with all duplicate reads removed and sorted by position.
+File with all duplicate reads removed and sorted by position. \t
 **Note:** If the samples go through read sorting (allopolyploids with RUN_READ_SORTING=True) these files will not be present. Instead, you will have sorted bam files in your read_sorting output directory (See below). These files are generated because sorted bam files are required by Qualimap to produce mapping quality reports for MultiQC.
 
 ### [Extraction](#extraction)  
