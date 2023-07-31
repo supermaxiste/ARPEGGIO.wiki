@@ -74,7 +74,7 @@ output
 ```
 **NOTE: All the reports in this folder are already included in the MultiQC report**  
 
-This folder includes one folder per extraction with a similar name format as the main folder. The only differences are: 1) the folder for parent species ends with `p1` or `p2` depending on the parent and 2) the folder for allopolyploids ending with `12` include merged information between folders `1` and `2`. The reason of this merge is to simplify steps downstream. The prefixes of the files in these folders varies depending on which steps were run upstream and the type of data (SE or PE). Each folder (besides the folders ending in `12`) have the following files:
+This folder includes one folder per extraction with a similar name format as the main folder. The only differences are: 1) the folder for parent species ends with `1` or `2` depending on the parent and 2) the folder for allopolyploids ending with `12` include merged information between folders `1` and `2`. The reason of this merge is to simplify steps downstream. The prefixes of the files in these folders varies depending on which steps were run upstream and the type of data (SE or PE). Each folder (besides the folders ending in `12`) have the following files:
 
 * `<VARYING_PREFIX>.deduplicated.M-bias.txt`
 
