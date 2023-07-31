@@ -97,11 +97,11 @@ Report about methylation extraction statistics.
 * `CHG_<VARYING_PREFIX>.deduplicated.txt`
 * `CHH_<VARYING_PREFIX>.deduplicated.txt`
 
-Context specific methylation information. More info about those files can be found [here](https://rawgit.com/FelixKrueger/Bismark/master/Docs/Bismark_User_Guide.html#iii-bismark-methylation-extractor) (Appendix III: "Bismark Methylation Extractor", paragraph OUTPUT).
+Context specific methylation information. More info about those files can be found [here](https://github.com/FelixKrueger/Bismark/blob/master/docs/bismark/methylation_extraction.md) (Appendix III: "Bismark Methylation Extractor", paragraph OUTPUT).
 
 * `<VARYING_PREFIX>.CX_report.txt`
 
-This file has information about methylation status of all cytosines in the species' genome. You can find more details about the content of the file [here](https://rawgit.com/FelixKrueger/Bismark/master/Docs/Bismark_User_Guide.html#iii-bismark-methylation-extractor) (Section 3, paragraph IV: "Bismark methylation extractor"). 
+This file has information about methylation status of all cytosines in the species' genome. You can find more details about the content of the file [here](https://www.bioinformatics.babraham.ac.uk/projects/bismark/Bismark_User_Guide_v0.7.12.pdf) (Section 3, paragraph III: "Bismark methylation extractor"). 
 
 ## [Bisulfite_Genome](#bisulfite) 
 
