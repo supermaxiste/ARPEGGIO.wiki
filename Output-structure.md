@@ -53,6 +53,10 @@ output
 
 This folder includes one folder per deduplication with the same name format as the main folder. Each folder includes the following files:
 
+* `1.<SAMPLE_NAME>_R1_val_1_bismark_bt2_pe.deduplication_report.txt` or `2.<SAMPLE_NAME>_R1_val_1_bismark_bt2_pe.deduplication_report.txt`
+
+Report about deduplication statistics.
+
 * `1.<SAMPLE_NAME>_R1_val_1_bismark_bt2_pe.deduplicated.bam` or `2.<SAMPLE_NAME>_R1_val_1_bismark_bt2_pe.deduplicated.bam`
 
 File with all duplicate reads removed.
@@ -61,10 +65,6 @@ File with all duplicate reads removed.
  
 File with all duplicate reads removed and sorted by position. 
 **Note:** If the samples go through read sorting (allopolyploids with RUN_READ_SORTING=True) these files will not be present. Instead, you will have sorted bam files in your read_sorting output directory (See below). These files are generated because sorted bam files are required by Qualimap to produce mapping quality reports for MultiQC.
-
-* `1.<SAMPLE_NAME>_R1_val_1_bismark_bt2_pe.deduplication_report.txt` or `2.<SAMPLE_NAME>_R1_val_1_bismark_bt2_pe.deduplication_report.txt`
-
-Report about deduplication statistics.
 
 ### [Extraction](#extraction)  
 
