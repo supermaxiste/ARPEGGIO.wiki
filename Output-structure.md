@@ -234,6 +234,8 @@ This folder has one subfolder for each allopolyploid sample included in the anal
 *  `<SAMPLE_NAME>_classified2.ref.bam`: reads in bam2 (reads mapped to `ASSEMBLY_PARENT_2` in `config.yaml`) classified as coming from `ASSEMBLY_PARENT_2`
 *  `<SAMPLE_NAME>_classified2.alt.bam`: reads in bam2 (reads mapped to `ASSEMBLY_PARENT_2` in `config.yaml`) classified as coming from `ASSEMBLY_PARENT_1`
 * Both `<SAMPLE_NAME>_classified1.unk.bam` and `<SAMPLE_NAME>_classified2.unk.bam` contain reads that could not be classified, aligned to `ASSEMBLY_PARENT_1` and `ASSEMBLY_PARENT_2` respectively.
+* Both `<SAMPLE_NAME>_classified1.mul.bam` and `<SAMPLE_NAME>_classified2.mul.bam`, aligned to `ASSEMBLY_PARENT_1` and `ASSEMBLY_PARENT_2` respectively.
+* '<SAMPLE_NAME>_classified_reads.list', A tab-delimited text file with one row per read (or read pair if PE) and multiple columns holding information about mapping and classification. 
 
 For more information about these files, please visit the [EAGLE-RC repository](https://github.com/tony-kuo/eagle).
 
