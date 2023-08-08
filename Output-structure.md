@@ -4,7 +4,7 @@ The full output of ARPEGGIO is quite a maze, so here you can find a "map" to gui
 
 output <br>
 |-- [benchmark](#benchmark)   
-|--[Bismark](#bismark)  
+|-- [Bismark](#bismark)  
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [Deduplication](#deduplication)  
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [Extraction](#extraction)  
 |-- [Bisulfite_Genome](#bisulfite)  
