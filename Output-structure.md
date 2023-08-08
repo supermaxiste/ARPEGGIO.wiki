@@ -2,7 +2,8 @@ The full output of ARPEGGIO is quite a maze, so here you can find a "map" to gui
 
 ## Output overview
 
-output   
+output <br>
+|-- [benchmark](#benchmark)   
 |--[Bismark](#bismark)  
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [Deduplication](#deduplication)  
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [Extraction](#extraction)  
@@ -20,6 +21,17 @@ output
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- multiqc_report.html  
 |-- [qualimap](#qualimap)  
 |-- [read_sorting](#readsorting)  
+<br>
+
+## [benchmark](#benchmark)
+
+```
+output
+|-- benchmark
+```
+
+This folder contains one file per analysis (rule). Each file contains runtime information for the specific rule. For more details see [here](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html#benchmark-rules). 
+
 
 ## [Bismark](#bismark)
 
