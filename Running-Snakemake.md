@@ -5,7 +5,7 @@ snakemake -n
 ```
 
 If you're getting a list of rules starting with `Job counts`, the settings are fine.
-Snakemake uses by default all the available cores/threads in a machine, so the user should also use the `-j` or `--cores` parameters to set an upper limit on the cores/threads used. For example to run Snakemake with 1 core, use:
+Snakemake requires you to specify the maximum number of cores/threads that the workflow should use. This can be set using the `-j` or `--cores` parameters. For example to run Snakemake with 1 core, use:
 
 ```
 snakemake --use-conda -j 1
