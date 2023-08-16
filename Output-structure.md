@@ -178,7 +178,7 @@ The first file `A_v_B_diploid.txt` (or `A_v_B_polyploid.txt`) is the output from
 ```
 geneID      seqname      start      end      region_start    region_end      overlap_length    methylation_status
 ```
-`geneID` = gene ID extracted from annotation file, `seqname` = chromosome/scaffold, `start` = start position of the gene, `end` = end position of the gene, `region_start` = start position of the DMR, `region_end` = end position of the DMR, `overlap_length` = length of the overlap between DMR and gene region, `methylation_status` = direction of change in methylation: increase means the allopolyploid has increased methylation, decrease means the allopolyploid has decreased methylation.
+`geneID` = gene ID extracted from annotation file, `seqname` = chromosome/scaffold, `start` = start position of the gene, `end` = end position of the gene, `region_start` = start position of the DMR, `region_end` = end position of the DMR, `overlap_length` = length of the overlap between DMR and gene region, `methylation_status` = direction of change in methylation: increase means that group A has increased methylation, decrease means that group A has decreased methylation.
 
 ## [FastQC](#fastqc)  
 
