@@ -43,7 +43,7 @@ output
 ```
 **NOTE: All the reports in this folder are already included in the MultiQC report**  
 
-The main folder includes one folder per alignment, one deduplication folder (see below) and one extraction folder (see below). Each folder with different a alignment has the following name format: `<SAMPLE_NAME>_<GENOME_ALIGNED>`. So if a folder is called `allopolyploid123_2` it means it contains the alignment of the sample `allopolyploid123` to the genome of the second parental species. 
+The main folder includes one folder per alignment, one deduplication folder (see below) and one extraction folder (see below). Each folder with a different alignment has the following name format: `<SAMPLE_NAME>_<GENOME_ALIGNED>`. So if a folder is called `allopolyploid123_2` it means it contains the alignment of the sample `allopolyploid123` to the genome of the second parental species. 
 Each folder includes the following files:
 
 * `1.<SAMPLE_NAME>_R1_val_1_bismark_bt2_PE_report.txt` or `2.<SAMPLE_NAME>_R1_val_1_bismark_bt2_PE_report.txt`
